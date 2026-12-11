@@ -1,5 +1,5 @@
 # smallsteps
-
+![Small Steps](smallsteps%20banner.jpg)
 An open collection of practical tools, templates and notes for people working in sustainability. Mostly for small teams, and for anyone handling it alongside another job.
 
 Source for [smallsteps.here](https://smallsteps.here) — a small collection of sustainability tools and notes.
