@@ -1,0 +1,25 @@
+# Small Steps
+
+> An open collection of practical sustainability tools, templates and notes for people working in sustainability, particularly those in small teams or handling it alongside another job. Independent, Singapore-based, free to read, no paywall.
+
+The collection is at an early stage and most entries are still to come. The site is deliberately small, publishes no schedule, and is not a directory. Text is licensed CC BY 4.0 and the HTML source is MIT.
+
+## Main
+
+- [Home](https://smallsteps.here/): What the site is, the three planned categories, the editorial ground rules, and the contact form.
+- [The collection](https://smallsteps.here/tools): Everything published so far, newest first. Entries marked as hosted here live on this site; others point to open-source projects on GitHub.
+- [Privacy](https://smallsteps.here/privacy): What the contact form collects, which third parties process it, and how to request deletion.
+
+## Facts
+
+- Contact is by form only, at https://smallsteps.here/#share. No email address is published anywhere on the site.
+- Planned categories: tools, first-person notes, and optional peer conversations.
+- Status labels used on entries: Prototype, Experimental, Tested, Maintained, Archived.
+- Editorial rules: no employer material or personal data without permission, no undisclosed sponsorship, no obligation to grow or publish on a schedule.
+- Licensing: text CC BY 4.0, code MIT. Third-party projects linked from the collection keep their own licences.
+
+## Optional
+
+- [Code licence](https://smallsteps.here/LICENSE.txt): MIT, covering the HTML source.
+- [Text licence](https://smallsteps.here/LICENSE-CC-BY.txt): CC BY 4.0, covering the written content.
+- [404](https://smallsteps.here/404.html): Error page, not content.
