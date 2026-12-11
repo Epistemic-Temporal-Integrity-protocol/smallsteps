@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8f7f2">
+<title>Small Steps | Sustainability tools and notes for small teams</title>
+<meta name="description" content="A free, open collection of sustainability tools, templates and honest notes for practitioners working in small teams or alongside another job.">
+<link rel="canonical" href="https://smallsteps.here/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Small Steps | Sustainability tools and notes for small teams">
+<meta property="og:description" content="Free sustainability tools, templates and candid write-ups for people doing the work without a dedicated team.">
+<meta property="og:url" content="https://smallsteps.here/">
+<meta property="og:site_name" content="Small Steps">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23243b30'/%3E%3Crect x='7' y='18' width='5' height='5' rx='1.4' fill='%23d8e5b6'/%3E%3Crect x='13' y='13' width='5' height='5' rx='1.4' fill='%23d8e5b6'/%3E%3Crect x='19' y='8' width='5' height='5' rx='1.4' fill='%23d8e5b6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://challenges.cloudflare.com">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          canvas: '#f8f7f2',
+          paper: '#fffefa',
+          ink: '#243b30',
+          muted: '#637469',
+          sage: '#68865b',
+          light: '#e8eddf',
+          line: '#d9e1d5',
+          accent: '#d8e5b6',
+          soft: '#eff2e9'
+        }
+      }
+    }
+  };
+</script>
+<style>
+  body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  a:hover{text-decoration:underline}
+  .eyebrow{color:#53704f;font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+  .h2{font-size:clamp(32px,4vw,50px);line-height:1.17;letter-spacing:-2px;font-weight:800;margin:14px 0 16px;color:#243b30}
+  .accent{font-family:Georgia,serif;font-style:italic;font-weight:400;color:#68865b}
+  .btn{display:inline-block;border:1px solid #243b30;background:#243b30;color:#fff;border-radius:999px;padding:11px 20px;font-size:13px;font-weight:700;transition:.2s}
+  .btn:hover{background:#385b48;color:#fff;text-decoration:none}
+  .btn-outline{background:transparent;color:#243b30}
+  .btn-outline:hover{background:#e8eddf;color:#243b30}
+  .btn-light{background:#e6eecf;border-color:#e6eecf;color:#243b30}
+  .btn-light:hover{background:#f2f7e2;color:#243b30}
+  .mark{position:relative;display:inline-block;width:38px;height:35px;flex:none}
+  .mark i{position:absolute;width:12px;height:12px;background:#68865b;border-radius:3px}
+  .mark i:nth-child(1){left:0;top:22px}
+  .mark i:nth-child(2){left:13px;top:11px}
+  .mark i:nth-child(3){left:26px;top:0}
+  .arch{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#e5ebdb;border-radius:190px 190px 22px 22px;min-height:380px}
+  .arch::before,.arch::after{content:"";position:absolute;left:50%;transform:translateX(-50%);border:1px solid #c9d6c0;border-radius:50%}
+  .arch::before{width:280px;height:280px;top:60px}
+  .arch::after{width:360px;height:360px;top:20px}
+  .stones{position:relative;z-index:2;width:240px;height:200px}
+  .stones b{position:absolute;display:block;width:70px;height:70px;background:#63815c;border-radius:17px;transform:rotate(-7deg)}
+  .stones b:nth-child(1){left:0;bottom:0}
+  .stones b:nth-child(2){left:85px;bottom:66px}
+  .stones b:nth-child(3){left:170px;bottom:132px}
+  .quote{border-left:3px solid #68865b;background:#e9eddf;border-radius:0 13px 13px 0;padding:26px 30px;font-family:Georgia,serif;font-size:22px;line-height:1.45;color:#243b30}
+  :focus-visible{outline:3px solid #89a874;outline-offset:3px}
+  .field{width:100%;border:1px solid #d9e1d5;background:#fff;border-radius:10px;padding:10px 14px;font-size:15px;color:#243b30}
+  .field::placeholder{color:#9aa89f}
+  .field:focus{outline:none;border-color:#68865b;box-shadow:0 0 0 3px rgba(104,134,91,.18)}
+  .tslot{display:flex;justify-content:flex-start;min-height:65px}
+  @media(max-width:900px){.arch{min-height:290px}.stones{transform:scale(.78)}}
+</style>
+</head>
+<body class="bg-canvas text-ink">
+
+<header class="sticky top-0 z-30 border-b border-line bg-[rgba(248,247,242,.97)]">
+  <nav class="mx-auto flex max-w-[1160px] items-center justify-between gap-5 px-5 py-4 sm:min-h-[76px] sm:px-7">
+    <a href="#top" class="flex items-center gap-3 text-[25px] font-extrabold tracking-[-1.4px] hover:no-underline" aria-label="Small Steps home">
+      <span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span>smallsteps<span class="text-sage">.</span></span>
+    </a>
+
+    <button id="menu" type="button" class="rounded-lg border border-line px-3 py-1.5 text-sm font-semibold sm:hidden" aria-expanded="false" aria-controls="links">Menu</button>
+
+    <div id="links" class="absolute inset-x-0 top-full hidden flex-col gap-4 border-b border-line bg-canvas px-6 pb-6 pt-4 text-sm font-semibold shadow-sm sm:static sm:inset-auto sm:flex sm:flex-row sm:items-center sm:gap-[25px] sm:border-0 sm:bg-transparent sm:p-0 sm:text-[13px] sm:shadow-none">
+      <a href="#thinking" class="text-muted hover:text-ink hover:no-underline sm:text-ink">Our thinking</a>
+      <a href="#collection" class="text-muted hover:text-ink hover:no-underline sm:text-ink">The collection</a>
+      <a href="#rules" class="text-muted hover:text-ink hover:no-underline sm:text-ink">Ground rules</a>
+      <a href="#share" class="btn sm:ml-1">Say hello ↗</a>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="mx-auto grid max-w-[1160px] items-center gap-12 px-5 py-16 sm:px-7 sm:py-[90px] lg:grid-cols-[1.25fr_.75fr] lg:gap-[60px] lg:py-[110px]">
+    <div>
+      <p class="eyebrow">Made, found, tried &amp; shared</p>
+      <h1 class="mb-6 mt-5 text-[clamp(42px,6.4vw,78px)] font-extrabold leading-[1.07] tracking-[-3px]">
+        Sustainability tools for<br>
+        the work that doesn't fit<br>
+        <span class="accent">the job title.</span>
+      </h1>
+      <p class="max-w-[600px] text-lg leading-[1.75] text-[#52665a]">
+        An open collection of practical tools, templates and notes for people working in sustainability. Mostly for small teams, and for anyone handling it alongside another job.
+      </p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="#collection" class="btn">Open the collection ↗</a>
+        <a href="#thinking" class="btn btn-outline">Why it exists</a>
+      </div>
+    </div>
+
+    <div class="arch" role="img" aria-label="Three stepping stones rising like steps">
+      <div class="stones" aria-hidden="true"><b></b><b></b><b></b></div>
+      <span class="absolute bottom-6 z-[3] text-xs tracking-wide text-[#58705d]">For the people doing the work.</span>
+    </div>
+  </section>
+
+  <!-- Dark band -->
+  <div class="bg-ink text-[#e9f0e8]">
+    <div class="mx-auto flex max-w-[1160px] flex-wrap justify-between gap-4 px-5 py-[18px] text-[13px] sm:px-7">
+      <span>Singapore-founded · Independent · Free to read</span>
+      <span>No paywall. No sales pitch. No pressure to keep up.</span>
+    </div>
+  </div>
+
+  <!-- The idea -->
+  <section id="thinking" class="scroll-mt-[90px] py-16 sm:py-[90px]">
+    <div class="mx-auto grid max-w-[1160px] gap-10 px-5 sm:px-7 lg:grid-cols-[.9fr_1.1fr] lg:gap-20">
+      <div>
+        <p class="eyebrow">The thinking behind Small Steps</p>
+        <h2 class="h2">There's more to sustainability work than the annual report shows.</h2>
+      </div>
+      <div class="space-y-5 text-[17px] leading-[1.75] text-[#53675b]">
+        <p>Sustainability work takes people into subjects they never planned to study. One week it's emissions data; the next it's an energy tariff, a budget that won't stretch, or a question with no clean answer.</p>
+        <p>Small Steps collects what those people build and learn, including the parts that don't make it into the report.</p>
+        <p>You'll find a small HTML tool someone wrote to stop repeating a task, a workflow that survived an audit, notes from a project that half-worked, and a plain explanation of something the author was figuring out for the first time.</p>
+        <p class="text-ink">Read one and you should come away thinking: I could probably do this myself.</p>
+        <p class="quote mt-8">One well-explained tool that helps someone take a sensible next step is already worth sharing.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- The collection -->
+  <section id="collection" class="scroll-mt-[90px] bg-soft py-16 sm:py-[90px]">
+    <div class="mx-auto max-w-[1160px] px-5 sm:px-7">
+      <p class="eyebrow">The public collection</p>
+      <h2 class="h2">A small shelf of sustainability tools, not a directory.</h2>
+      <p class="max-w-[670px] text-[17px] leading-[1.75] text-muted">
+        Most of what goes up is small. A tool that saves an afternoon. A note that explains a term you were half-embarrassed to ask about. The shelf grows when someone sends something, not on a publishing schedule.
+      </p>
+
+      <div class="mt-9 grid gap-[18px] md:grid-cols-3">
+        <article class="flex min-h-[250px] flex-col rounded-[14px] border border-line bg-paper p-7">
+          <p class="text-[11px] font-extrabold tracking-[1.2px] text-sage">01 / TOOLS</p>
+          <h3 class="mb-3 mt-6 text-[21px] leading-[1.3] tracking-[-.6px]">The Toolbox</h3>
+          <p class="text-sm leading-[1.65] text-muted">
+            Original HTML tools, links to open-source projects, and write-ups of what actually happened. Each entry names the problem, who it's for, the licence, dependencies, what was tested and what still breaks.
+          </p>
+        </article>
+
+        <article class="flex min-h-[250px] flex-col rounded-[14px] border border-line bg-paper p-7">
+          <p class="text-[11px] font-extrabold tracking-[1.2px] text-sage">02 / NOTES</p>
+          <h3 class="mb-3 mt-6 text-[21px] leading-[1.3] tracking-[-.6px]">The Notebook</h3>
+          <p class="text-sm leading-[1.65] text-muted">
+            Short first-person pieces on AI-assisted workflows, conference takeaways, templates, event logistics and environmental projects. A few honest paragraphs beat a polished report.
+          </p>
+        </article>
+
+        <article class="flex min-h-[250px] flex-col rounded-[14px] border border-line bg-paper p-7">
+          <p class="text-[11px] font-extrabold tracking-[1.2px] text-sage">03 / TALK</p>
+          <h3 class="mb-3 mt-6 text-[21px] leading-[1.3] tracking-[-.6px]">The Conversations</h3>
+          <p class="text-sm leading-[1.65] text-muted">
+            Optional peer discussions, and occasionally audio. Recording is opt-in and kept well away from private gatherings. Guests see what will publish and can flag anything sensitive first.
+          </p>
+        </article>
+      </div>
+
+      <div class="mt-7 flex flex-wrap items-center gap-2">
+        <span class="rounded-full border border-line bg-paper px-3 py-1 text-xs text-muted">Prototype</span>
+        <span class="rounded-full border border-line bg-paper px-3 py-1 text-xs text-muted">Experimental</span>
+        <span class="rounded-full border border-line bg-paper px-3 py-1 text-xs text-muted">Tested</span>
+        <span class="rounded-full border border-line bg-paper px-3 py-1 text-xs text-muted">Maintained</span>
+        <span class="rounded-full border border-line bg-paper px-3 py-1 text-xs text-muted">Archived</span>
+        <span class="text-xs text-muted">A “Tested” label has to mean more than the file opened.</span>
+      </div>
+
+      <p class="mt-5 text-sm leading-relaxed text-muted">
+        The shelf is mostly empty while this is being built. Reading, downloading and asking a question all count as taking part.
+      </p>
+    </div>
+  </section>
+
+  <!-- Ground rules -->
+  <section id="rules" class="scroll-mt-[90px] py-16 sm:py-[90px]">
+    <div class="mx-auto grid max-w-[1160px] gap-10 px-5 sm:px-7 lg:grid-cols-[.9fr_1.1fr] lg:gap-20">
+      <div>
+        <p class="eyebrow">What stays firm</p>
+        <h2 class="h2">Rules that don't bend when things get interesting.</h2>
+        <p class="max-w-[430px] text-[17px] leading-[1.75] text-muted">
+          Anyone sending something in should know where the lines sit before they write a word.
+        </p>
+      </div>
+      <ul class="divide-y divide-line border-t border-line">
+        <li class="py-6">
+          <p class="text-[17px] leading-[1.7] text-[#53675b]">No employer material, personal data or private conversations go out without permission.</p>
+        </li>
+        <li class="py-6">
+          <p class="text-[17px] leading-[1.7] text-[#53675b]">Testing claims and environmental outcomes get stated plainly, or left out.</p>
+        </li>
+        <li class="py-6">
+          <p class="text-[17px] leading-[1.7] text-[#53675b]">No sponsor or event partner buys editorial control, and any exchange of activities is disclosed.</p>
+        </li>
+        <li class="py-6">
+          <p class="text-[17px] leading-[1.7] text-[#53675b]">Nothing obliges Small Steps to grow, monetise or publish on a schedule. Ideas can be paused, reshaped or dropped.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Flexible path -->
+  <section class="bg-soft py-16 sm:py-[90px]">
+    <div class="mx-auto max-w-[1160px] px-5 sm:px-7">
+      <p class="eyebrow">A flexible path, not a timetable</p>
+      <h2 class="h2">If it grows, it grows.</h2>
+      <p class="max-w-[670px] text-[17px] leading-[1.75] text-muted">
+        These stages can overlap, arrive out of order, or never happen. None of them are required for the first version to be worth reading.
+      </p>
+
+      <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4 lg:gap-5">
+        <div class="border-t-2 border-[#a2b89b] pt-5">
+          <p class="text-xs font-extrabold tracking-wide text-[#6e8a64]">START HERE</p>
+          <h3 class="mb-2 mt-3 text-[18px] leading-[1.25]">Share useful knowledge</h3>
+          <p class="text-sm leading-[1.65] text-muted">One tool, a few honest notes and links worth a look. That's enough for V1.</p>
+        </div>
+        <div class="border-t-2 border-[#a2b89b] pt-5">
+          <p class="text-xs font-extrabold tracking-wide text-[#6e8a64]">IF THERE'S INTEREST</p>
+          <h3 class="mb-2 mt-3 text-[18px] leading-[1.25]">Have conversations</h3>
+          <p class="text-sm leading-[1.65] text-muted">Informal meetups or an occasional podcast. No schedule attached.</p>
+        </div>
+        <div class="border-t-2 border-[#a2b89b] pt-5">
+          <p class="text-xs font-extrabold tracking-wide text-[#6e8a64]">IF WE CHOOSE TO</p>
+          <h3 class="mb-2 mt-3 text-[18px] leading-[1.25]">Try something together</h3>
+          <p class="text-sm leading-[1.65] text-muted">A small conservation contribution or a practical experiment, with the lessons written up.</p>
+        </div>
+        <div class="border-t-2 border-[#a2b89b] pt-5">
+          <p class="text-xs font-extrabold tracking-wide text-[#6e8a64]">IF IT MAKES SENSE</p>
+          <h3 class="mb-2 mt-3 text-[18px] leading-[1.25]">Connect more widely</h3>
+          <p class="text-sm leading-[1.65] text-muted">Conference collaborations, practitioner exchanges, a Small Steps Corner with a few chairs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contributing -->
+  <section class="py-16 sm:py-[90px]">
+    <div class="mx-auto max-w-[1160px] px-5 sm:px-7">
+      <p class="eyebrow">Contributing</p>
+      <h2 class="h2">Reading counts as participation.</h2>
+      <p class="max-w-[670px] text-[17px] leading-[1.75] text-muted">
+        Contributions are voluntary. Sending a question, reporting a broken link, or saying a guide didn't work for you are all useful. If you do want to send something, the path is short.
+      </p>
+
+      <div class="mt-9 grid gap-[18px] sm:grid-cols-2">
+        <div class="rounded-[14px] border border-line bg-paper p-6">
+          <p class="text-[11px] font-extrabold tracking-[1.2px] text-sage">STEP 01</p>
+          <p class="mt-3 text-[15px] leading-[1.7] text-[#53675b]">Send it over: a note, a tool, or a correction to something already up.</p>
+        </div>
+        <div class="rounded-[14px] border border-line bg-paper p-6">
+          <p class="text-[11px] font-extrabold tracking-[1.2px] text-sage">STEP 02</p>
+          <p class="mt-3 text-[15px] leading-[1.7] text-[#53675b]">It gets read, and you get a reply with questions.</p>
+        </div>
+        <div class="rounded-[14px] border border-line bg-paper p-6">
+          <p class="text-[11px] font-extrabold tracking-[1.2px] text-sage">STEP 03</p>
+          <p class="mt-3 text-[15px] leading-[1.7] text-[#53675b]">You approve any substantive edit and decide how you're credited.</p>
+        </div>
+        <div class="rounded-[14px] border border-line bg-paper p-6">
+          <p class="text-[11px] font-extrabold tracking-[1.2px] text-sage">STEP 04</p>
+          <p class="mt-3 text-[15px] leading-[1.7] text-[#53675b]">It goes up. If it later needs fixing or removing, there's a route for that too.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA + contact form -->
+  <section id="share" class="scroll-mt-[90px] pb-16 sm:pb-[90px]">
+    <div class="mx-auto max-w-[1160px] px-5 sm:px-7">
+      <div class="grid gap-8 rounded-[22px] bg-ink px-6 py-10 text-white sm:px-12 sm:py-14 lg:grid-cols-2 lg:items-start lg:gap-12 lg:px-16">
+        <div>
+          <p class="text-[11px] font-extrabold uppercase tracking-[2px] text-accent">Got something worth sharing?</p>
+          <h2 class="mb-3 mt-4 text-[clamp(30px,4vw,46px)] font-extrabold leading-[1.1] tracking-[-2px]">Pull up a chair.</h2>
+          <p class="max-w-[460px] leading-[1.75] text-[#d5e3d7]">
+            A tool you built, a project you found useful, a lesson from something that didn't work, or a good question. No perfect article needed, and no pressure to contribute at all.
+          </p>
+          <p class="mt-6 max-w-[460px] text-sm leading-[1.7] text-[#a9c2b0]">
+            Replies are slow. Small Steps runs on spare evenings, so a week is normal.
+          </p>
+        </div>
+
+        <form id="contact-form" class="rounded-[16px] bg-paper p-6 text-ink sm:p-7" novalidate>
+          <div id="form-status" class="mb-4 hidden rounded-[10px] border px-4 py-3 text-sm" role="status" aria-live="polite"></div>
+
+          <div class="absolute -left-[9999px]" aria-hidden="true">
+            <label for="website">Leave this empty</label>
+            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="space-y-3">
+            <div>
+              <label for="name" class="mb-1 block text-xs font-semibold uppercase tracking-wide text-muted">Name</label>
+              <input id="name" name="name" type="text" required autocomplete="name" class="field" placeholder="Who's writing?">
+            </div>
+            <div>
+              <label for="email" class="mb-1 block text-xs font-semibold uppercase tracking-wide text-muted">Email</label>
+              <input id="email" name="email" type="email" required autocomplete="email" class="field" placeholder="Where to reply">
+            </div>
+            <div>
+              <label for="message" class="mb-1 block text-xs font-semibold uppercase tracking-wide text-muted">Message</label>
+              <textarea id="message" name="message" rows="4" required class="field resize-y" placeholder="A tool, a link, a correction, or a question."></textarea>
+            </div>
+          </div>
+
+          <div class="mt-4">
+            <div id="turnstile-slot" class="tslot"></div>
+          </div>
+
+          <button id="form-submit" type="submit" class="btn mt-4 w-full">Send it</button>
+          <p class="mt-3 text-xs leading-relaxed text-muted">
+            Your name and address are used to reply, nothing else. See the
+            <a href="/privacy" class="font-semibold text-ink underline decoration-line underline-offset-2 hover:decoration-sage">privacy note</a>.
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="border-t border-line">
+  <div class="mx-auto flex max-w-[1160px] flex-col gap-3 px-5 py-9 text-xs text-muted sm:flex-row sm:items-center sm:justify-between sm:px-7">
+    <span><strong class="text-ink">smallsteps.</strong> For the people doing the work.</span>
+    <span>Open knowledge · Practical independence · Permission to remain small</span>
+    <span>smallsteps.here · Working draft, December 2026 · <a href="/LICENSE.txt" class="text-muted hover:text-ink">Code MIT</a> · <a href="/LICENSE-CC-BY.txt" class="text-muted hover:text-ink">Text CC BY 4.0</a> · <a href="/privacy" class="text-muted hover:text-ink">Privacy</a></span>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Small Steps",
+  "alternateName": "smallsteps.here",
+  "url": "https://smallsteps.here/",
+  "description": "An open collection of free sustainability tools, templates and first-person notes for practitioners in small teams.",
+  "inLanguage": "en",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Small Steps",
+    "url": "https://smallsteps.here/",
+    "foundingLocation": "Singapore"
+  }
+}
+</script>
+
+<script>
+(() => {
+  const menu = document.getElementById('menu');
+  const links = document.getElementById('links');
+  menu.addEventListener('click', () => {
+    const open = links.classList.toggle('hidden');
+    links.classList.toggle('flex', !open);
+    menu.setAttribute('aria-expanded', String(!open));
+  });
+  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    links.classList.add('hidden');
+    links.classList.remove('flex');
+    menu.setAttribute('aria-expanded', 'false');
+  }));
+})();
+</script>
+
+<script>
+  window.TURNSTILE_SITE_KEY = '0x4AAAAAAGqRJGH8jdLvEw16';
+  window.turnstileWidgetId = null;
+
+  window.turnstileReady = function () {
+    const slot = document.getElementById('turnstile-slot');
+    if (!slot || !window.turnstile) return;
+
+    // The widget cannot render narrower than about 300px, so pick the size
+    // from the space actually available rather than the viewport width.
+    const size = slot.clientWidth < 320 ? 'compact' : 'flexible';
+
+    window.turnstileWidgetId = window.turnstile.render(slot, {
+      sitekey: window.TURNSTILE_SITE_KEY,
+      size,
+      theme: 'light',
+    });
+  };
+</script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&amp;onload=turnstileReady" async defer></script>
+
+<script>
+(() => {
+  const form = document.getElementById('contact-form');
+  const status = document.getElementById('form-status');
+  const btn = document.getElementById('form-submit');
+
+  if (!form) return;
+
+  const ENDPOINT = 'https://form.smallsteps.here';
+  const started = Date.now();
+
+  const show = (kind, text) => {
+    status.textContent = text;
+    status.className = 'mb-4 rounded-[10px] border px-4 py-3 text-sm ' + (
+      kind === 'ok'
+        ? 'border-[#b8e6cc] bg-[#e6f9ed] text-[#1d8a4f]'
+        : 'border-[#f5c6c2] bg-[#fdf0ef] text-[#a4302a]'
+    );
+  };
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const label = btn.textContent;
+    btn.disabled = true;
+    btn.textContent = 'Sending';
+
+    const payload = Object.fromEntries(new FormData(form));
+    payload.ms = Date.now() - started;
+
+    try {
+      const res = await fetch(ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      });
+      const data = await res.json().catch(() => ({}));
+
+      if (res.ok && data.ok) {
+        show('ok', "Sent. I'll write back when I get to it.");
+        form.reset();
+      } else {
+        show('err', data.error || 'That did not go through. Try again shortly.');
+      }
+    } catch {
+      show('err', 'No connection to the form. Try again later.');
+    } finally {
+      btn.disabled = false;
+      btn.textContent = label;
+      if (window.turnstile && window.turnstileWidgetId !== null) {
+        window.turnstile.reset(window.turnstileWidgetId);
+      }
+    }
+  });
+})();
+</script>
+
+</body>
+</html>
